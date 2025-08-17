@@ -1,3 +1,5 @@
-let firstname = prompt('Enter your first name');
-
-console.log('hello' + firstname)
+interface usertype {
+    firstname: string,
+    lastname: string,
+    age: number
+}
