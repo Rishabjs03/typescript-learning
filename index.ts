@@ -69,7 +69,27 @@ interface user {
 }
 
 type updateprops = Pick<user, 'name' | 'age' | 'email'>
+// partial api
+type updatepropsoptional = Partial<updateprops>
 
-function udpateuser(updateprops: updateprops) {
+function udpateuser(updateprops: updatepropsoptional) {
 
 }
+// record
+// type users = Record<string, user>
+// const users: user = {
+//     "hi": { age: 12, name: 'harkirat' }
+//     "yo": { age: 16, name: 'rishab' }
+
+// }
+// map
+type USers = {
+    name: string;
+    age: number;
+}
+
+const users = new Map<string, USers>()
+users.set('hmajs', { name: 'rishab', age: 12 })
+
+const userss = users.get('hmajs');
+console.log(userss)
