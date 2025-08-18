@@ -58,3 +58,18 @@ const teamLead: teamlead = {
     department: 'software developer'
 
 }
+
+// pick api
+
+interface user {
+    id: string;
+    name: string;
+    age: string;
+    email: string;
+}
+
+type updateprops = Pick<user, 'name' | 'age' | 'email'>
+
+function udpateuser(updateprops: updateprops) {
+
+}
